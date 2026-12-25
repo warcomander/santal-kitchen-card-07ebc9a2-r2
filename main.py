@@ -32,7 +32,12 @@ def build_card():
 
 
 def check_arithmetic():
-    """Guard the gram sums the card promises a home perfumer."""
+    """Guard the gram sums the card promises a home perfumer.
+
+    Tier shares are 65/25/10 percent of the 9.00 g concentrate,
+    and the concentrate is 18% of the finished 50.00 g spray;
+    both facts are asserted, not merely printed.
+    """
     base = 2.70 + 1.80 + 0.60 + 0.45 + 0.30
     heart = 0.75 + 0.75 + 0.45 + 0.30
     top = 0.60 + 0.30
